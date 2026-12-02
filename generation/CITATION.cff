@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the original repository."
+title: "Synthetic Dialogue Generator"
+version: 2.7.0
+type: software
+authors:
+  - family-names: Qin
+    given-names: Qianyi
+repository-code: "https://github.com/qqymarshtomp/synthetic-dialogue-generator"
+license: MIT
+

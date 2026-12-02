@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gazetalk-synthetic-dialogue-generator"
+version = "2.7.0"
+description = "Controlled synthetic aphasia-oriented dialogue generation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Qianyi Qin"}]
+dependencies = ["openai>=1.30.0"]
+keywords = ["aphasia", "synthetic-data", "conversation", "aac", "llm"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+gazetalk-generate-local = "gazetalk_synthetic.local_v2.run:main"
+gazetalk-generate = "gazetalk_synthetic.generate:main"
+gazetalk-evaluate = "gazetalk_synthetic.evaluate:main"
+gazetalk-evaluate-control = "gazetalk_synthetic.evaluate_control:main"
+gazetalk-audit-coherence = "gazetalk_synthetic.evaluate_coherence:main"
+gazetalk-check-constraints = "gazetalk_synthetic.check_constraints:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
